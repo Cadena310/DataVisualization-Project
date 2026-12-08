@@ -1,0 +1,14 @@
+{
+  "name": "data-visualization-project",
+  "main": "68299e5c451c0503@761.js",
+  "version": "761.0.0",
+  "homepage": "https://github.com/Cadena310/DataVisualization-Project",
+  "author": {
+    "name": "Cadena310",
+    "url": "https://github.com/Cadena310"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
