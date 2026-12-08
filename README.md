@@ -336,3 +336,7 @@ Illinois traffic stop records from the Illinois Department of Transportation (ID
 - Linking separate cells through a small event bus.
 - Designing themed visual metaphors (a citation slip and a traffic light) without losing the underlying data.
 - Splitting the work across a three-person team.
+
+**AI use**
+---
+AI tools were permitted for this project. They were used to help write parts of the chart code and this README. The analysis questions, the data processing approach and the design decisions were made by the team.
